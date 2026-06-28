@@ -93,7 +93,7 @@ nueva funcionalidad'`).
 ## Licencia y Créditos
 
 ### Licencia
-Este proyecto está bajo la Licencia [MIT / GPL-3.0] - ver el archivo [LICENSE](LICENSE) para
+Este proyecto está bajo la Licencia [Apache 2.0] - ver el archivo [LICENSE](LICENSE) para
 más detalles.
 
 ### Créditos y Agradecimientos
