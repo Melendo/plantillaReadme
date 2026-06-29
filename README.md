@@ -1,8 +1,8 @@
 # Nombre del Proyecto
-> Descripción concisa y clara de dos o tres líneas que explique el propósito del proyecto, el problema que resuelve y el valor que aporta.
+Descripción concisa y clara de dos o tres líneas que explique el propósito del proyecto, el problema que resuelve y el valor que aporta.
 
 # Descripción detallada
-> Expansión de la introducción del proyecto. Explica el contexto en el que nace, el problema específico que resuelve y por qué es necesaria esta solución. Describe detalladamente el público objetivo o los casos de uso principales.
+Expansión de la introducción del proyecto. Explica el contexto en el que nace, el problema específico que resuelve y por qué es necesaria esta solución. Describe detalladamente el público objetivo o los casos de uso principales.
 
 ## Índice
 - [Requisitos Previos](#requisitos-previos)
